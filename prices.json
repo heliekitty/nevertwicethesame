@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-22T21:48:59.572Z",
-  "asOf": "2026-12-22T21:48:59.562Z",
+  "updated": "2026-12-23T21:49:49.195Z",
+  "asOf": "2026-12-23T21:49:49.167Z",
   "source": "MetalCharts",
   "stale": false,
   "gold": {
-    "usdPerOz": 3597.9,
-    "usdPerGram": 115.68,
+    "usdPerOz": 3623.45,
+    "usdPerGram": 116.5,
     "karat": {
-      "9": 1349.21,
-      "14": 2104.77,
-      "18": 2698.42
+      "9": 1358.79,
+      "14": 2119.72,
+      "18": 2717.59
     }
   },
   "silver": {
-    "usdPerOz": 41.53,
-    "usdPerGram": 1.34
+    "usdPerOz": 42.04,
+    "usdPerGram": 1.35
   }
 }
