@@ -363,7 +363,7 @@ header button[data-a="drawer"]{display:flex;align-items:center;justify-content:c
 <script>
 document.getElementById('app').innerHTML='<div style="position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;align-items:center;justify-content:center">'+mothLoaderHTML()+'</div>';
 var K='ntts_items_v2',OK='ntts_order_v1',PER=25,MAX_UPLOAD=300*1024;
-var APP_VERSION='2.27.4',APP_DATE='2026-12-24 · 4:51 AM ET',UPDATE_URL='';
+var APP_VERSION='2.28.0',APP_DATE='2026-12-30 · 10:34 PM ET',UPDATE_URL='';
 var ICONS={reorder:"<path d='M8 20V4M8 4L4.5 7.5M8 4l3.5 3.5M16 4v16M16 20l-3.5-3.5M16 20l3.5-3.5'/>",coll:"<rect x='3' y='4' width='18' height='16' rx='2'/><path d='M3 10h18M8 14h8'/>",gem:"<path d='M7 4h10l4 5-9 11L3 9z'/><path d='M3 9h18M9 4l-1.5 5L12 20l4.5-11L15 4'/>",pkg:"<path d='M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z'/><path d='M3 7.5l9 4.5 9-4.5M12 12v9'/>",hand:"<path d='M5 11V7a1.5 1.5 0 0 1 3 0v4M8 11V5a1.5 1.5 0 0 1 3 0v6M11 11V6a1.5 1.5 0 0 1 3 0v6M14 11V8a1.5 1.5 0 0 1 3 0v7c0 3-2 5-5 5h-1c-2 0-3-1-4-3l-2-4'/>",x:"<path d='M6 6l12 12M18 6L6 18'/>",ring:"<circle cx='12' cy='14' r='6'/><path d='M9.5 8 12 4l2.5 4'/><path d='M12 9.5l1.5 2.5-1.5 2.5-1.5-2.5z'/>",earrings:"<path d='M7 3v3'/><path d='M7 6c-1.6 0-2.5 1.3-2.5 3S6 14 7 17c1-3 2.5-5 2.5-8C9.5 7.3 8.6 6 7 6z'/><path d='M17 3v3'/><path d='M17 6c-1.6 0-2.5 1.3-2.5 3S16 14 17 17c1-3 2.5-5 2.5-8C19.5 7.3 18.6 6 17 6z'/>",necklace:"<path d='M4 5c2 7 14 7 16 0'/><path d='M12 12.5V15'/><circle cx='12' cy='17' r='2.2'/>",bracelet:"<ellipse cx='12' cy='12' rx='8' ry='5.5'/><ellipse cx='12' cy='12' rx='5.5' ry='3'/>",watch:"<circle cx='12' cy='13' r='5.5'/><path d='M9 7.5 10 3h4l1 4.5M9 18.5 10 23h4l1-4.5'/><path d='M12 10.5V13l1.8 1.2'/>",heart:"<path d='M12 20s-7-4.4-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.6 12 20 12 20z'/>",wrench:"<path d='M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z'/>",key:"<g transform='rotate(-45 12.5 12)'><circle cx='8' cy='12' r='4'/><path d='M12 12h9M18 12v3M21 12v2.5'/></g>",curio:"<rect x='4' y='3' width='16' height='18' rx='1'/><path d='M3 3h18M3 21h18'/><path d='M12 3v18'/><path d='M4 11h16'/><path d='M10.5 7v1.5M13.5 7v1.5M10.5 15v1.5M13.5 15v1.5'/>",clock:"<circle cx='12' cy='12' r='9'/><path d='M12 7v5l3 2'/>",pencil:"<path d='M4 20h4L19 9l-4-4L4 16z'/><path d='M13.5 6.5l4 4'/>",lock:"<rect x='5' y='11' width='14' height='10' rx='2'/><path d='M8 11V7a4 4 0 0 1 8 0v4'/>",unlock:"<rect x='3.95' y='11' width='11.1' height='10' rx='2'/><path d='M12.8 11V6.3A3.3 3.3 0 0 1 19.4 6.3V9.5'/>",bag:"<path d='M5 8h14l-1 12H6z'/><path d='M9 8V6a3 3 0 0 1 6 0v2'/>",plus:"<path d='M12 5v14M5 12h14'/>",x:"<path d='M6 6l12 12M18 6L6 18'/>",spark:"<path d='M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z'/>",gallery:"<rect x='3' y='4' width='18' height='16' rx='2'/><circle cx='9' cy='10' r='2'/><path d='M21 16l-5-5-8 9'/>"};
 var ORN='<svg width="72" height="10" viewBox="0 0 72 10" fill="none" stroke="#a8864f" stroke-width="1.2"><path d="M0 5h28M44 5h28"/><path d="M36 1l4 4-4 4-4-4z"/></svg>';
 var ICOFIT_O={"reorder":[11.75,12,16],"coll":[12,12,16],"gem":[12,12,16],"ring":[12,12,16],"earrings":[12,10,15],"necklace":[12,12.1,16],"bracelet":[12,12,16],"watch":[12,13,20],"heart":[12,13.32,14],"wrench":[10.58,13.42,15.16],"key":[12.5,12,17.68],"curio":[12,12,18],"clock":[12,12,18],"pencil":[11.5,12.5,15],"lock":[12,12,18],"unlock":[12,12,17.99],"bag":[12,11.5,17],"plus":[12,12,14],"x":[12,12,12],"spark":[12,10,14],"gallery":[12,12,18]},ICOFIT_S={"coll":[12,12,16],"gem":[12,12,16],"ring":[12,11.5,17],"key":[12.25,12,18.74],"bag":[12,11.5,17],"plus":[12,12,19],"spark":[12,10,14]};
@@ -423,7 +423,7 @@ function designHTML(){
 var CATS=['Ring','Earrings','Necklace','Pendants & Charms','Chain','Bracelet','Watch','Brooches & Pins','Box','Other'];
 var CAT_ALIAS={'pendant':'Pendants & Charms','brooch':'Brooches & Pins','pin':'Brooches & Pins'};
 function catFix(v){var s=String(v||'').trim().toLowerCase();return CATS.filter(function(c){return c.toLowerCase()===s})[0]||CAT_ALIAS[s]||'Other'}
-var STAT=['Keep','Selling','Sold','Melted','Returned','Gifted'];
+var STAT=['Keep','Needs repair','Selling','Sold','Melted','Returned','Gifted'];
 var EXITS=['Sold','Melted','Returned','Gifted'];
 var WHERE=['Incoming','In possession','With a jeweler','On loan','Gone'];
 function migrateStatus(i){
@@ -1241,7 +1241,7 @@ function appearanceHTML(){
 function refreshAppearance(){var ab=document.getElementById('appBody');if(ab)ab.innerHTML=themeHTML()}
 function renderDrawer(){
  var dEl=document.getElementById('drawer'),keepY=(dEl.querySelector('.dbody')||{}).scrollTop||0;
- dEl.innerHTML='<div class="dbody"><h3 class="mh" style="margin:0 0 10px">Menu</h3>'+''+''+''+''+('<div style="margin:0 0 10px"><button data-a="sgopen" style="width:100%;justify-content:center">'+ico('ring',18)+' View Guides</button></div>')+('<div style="margin:0 0 10px"><button data-a="nav" data-v="gallery" style="width:100%;justify-content:center"'+(view==='gallery'?' class="on"':'')+'>'+ico('gallery',18)+' Manage Gallery</button></div>'+appBtnHTML()+(viewControls()?'<div class="dv"><span>'+ORN+'</span></div>'+viewControls():''))+(view==='jotd'||view==='sizeguide'?'':'<div class="dv"><span>'+ORN+'</span></div>')+(view==='jotd'||view==='coll'||view==='sizeguide'?'':view==='wishlist'?wishFilterHTML():filtersHTML())+'</div><div class="dfoot"><p class="meta" style="text-align:center;margin:0">'+verLine()+'</p></div>';
+ dEl.innerHTML='<div class="dbody"><h3 class="mh" style="margin:0 0 10px">Menu</h3>'+''+''+''+''+('<div style="margin:0 0 10px"><button data-a="sgopen" style="width:100%;justify-content:center">'+ico('ring',18)+' View Guides</button></div>')+('<div style="margin:0 0 10px"><button data-a="wrap" style="width:100%;justify-content:center">'+ico('spark',18)+' Year in Review</button></div>')+('<div style="margin:0 0 10px"><button data-a="nav" data-v="gallery" style="width:100%;justify-content:center"'+(view==='gallery'?' class="on"':'')+'>'+ico('gallery',18)+' Manage Gallery</button></div>'+appBtnHTML()+(viewControls()?'<div class="dv"><span>'+ORN+'</span></div>'+viewControls():''))+(view==='jotd'||view==='sizeguide'?'':'<div class="dv"><span>'+ORN+'</span></div>')+(view==='jotd'||view==='coll'||view==='sizeguide'?'':view==='wishlist'?wishFilterHTML():filtersHTML())+'</div><div class="dfoot"><p class="meta" style="text-align:center;margin:0">'+verLine()+'</p></div>';
 
  var nb=dEl.querySelector('.dbody');if(nb)nb.scrollTop=keepY;
 }
@@ -1263,7 +1263,7 @@ var TC={
  Transaction:[['Date Acquired',function(i){return esc(fmtDate(i.purchaseDate)||'—')}],['Seller',function(i){return esc(i.seller||'—')}],['Purchase Platform',function(i){return esc(i.purchasePlatform||'—')}],['Cost',function(i){return money(num(i.cost))}],['Shipping (acquired)',function(i){return money(num(i.acqShipping))}],['Taxes',function(i){return money(num(i.taxes))}],['Tariffs',function(i){return money(num(i.tariffs))}],['Repairs',function(i){return money(num(i.repairs))}],['Total Cost',function(i){return (num(i.acqShipping)==null&&num(i.taxes)==null&&num(i.tariffs)==null&&num(i.repairs)==null)?'—':calcs(i).totCost}],['Provenance',function(i){return esc(i.provenance||'—')}]],
  Stats:[['Whereabouts',function(i){return esc(i.whereabouts||'In possession')}],['Last Worn',function(i){return esc(fmtDate(i.wornLast)||'—')}],['Times Worn',function(i){return esc(i.wornCount==null||i.wornCount===''?'—':i.wornCount)}],['Rating',function(i){return stars(i.rating)||'—'}],['Photoshoot?',function(i){return i.photoshoot?'Yes':'No'}]]
 };
-function keepRows(){return items.filter(function(i){return i.status==='Keep'&&passTab(i)}).sort(groupCmp)}
+function keepRows(){return items.filter(function(i){return (i.status==='Keep'||i.status==='Needs repair')&&passTab(i)}).sort(groupCmp)}
 function renderTable(){
  var cols=TC[ctab];var list=keepRows(),body='',byCat={},order=[];
  list.forEach(function(i){var k=i.category||'Other';if(!byCat[k]){byCat[k]=[];order.push(k)}byCat[k].push(i)});
@@ -2158,6 +2158,67 @@ function renderJotd(){
   +'<div class="bar" style="margin:16px 0 0;justify-content:space-between;align-items:center"><span style="display:flex;gap:8px;flex-wrap:wrap"><button data-a="jlucky">Leave it to fate</button><button data-a="jreset">Start anew</button></span><span style="display:flex;align-items:center;gap:8px"><button class="pri" data-a="jwear"'+(ids.length?'':' disabled')+'>Adorn</button></span></div>';
 }
 function trackLinkHTML(i){var u=String(i.trackUrl||'').trim();if(!/^https?:\/\//i.test(u))return '';return '<p class="meta" style="text-align:center;margin:10px 0 0"><a class="link" href="'+esc(u)+'" target="_blank" rel="noopener">Track package<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:6px;vertical-align:-2px"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>'}
+var wrapIdx=0,wrapCards=null;
+function wrapOwned(){return vis().filter(function(i){return ['Sold','Gifted','Returned','Melted'].indexOf(i.status)<0&&i.whereabouts!=='Gone'})}
+function wrapCollect(){
+ var Y=String(new Date().getFullYear());
+ var owned=wrapOwned();
+ var inYear=owned.filter(function(i){return String(i.purchaseDate||'').slice(0,4)===Y});
+ var byType={};inYear.forEach(function(i){var c=i.category||'Other';byType[c]=(byType[c]||0)+1});
+ var gems={};inYear.forEach(function(i){var g=String((i.stone&&i.stone[0])||'').trim().toLowerCase();if(!g||g.indexOf('diamond')>-1)return;gems[g]=(gems[g]||0)+1});
+ var gTop=0;Object.keys(gems).forEach(function(k){if(gems[k]>gTop)gTop=gems[k]});
+ var gemNames=Object.keys(gems).filter(function(k){return gems[k]===gTop}).map(function(k){return k.split(' ').map(function(w){return w.charAt(0).toUpperCase()+w.slice(1)}).join(' ')});
+ var worn=CATS.map(function(c){var list=owned.filter(function(i){return (i.category||'Other')===c&&(Number(i.wornCount)||0)>0}).sort(function(a,b){return (Number(b.wornCount)-Number(a.wornCount))||(Number(a.id)-Number(b.id))});return {c:c,i:list[0]||null,n:list[0]?Number(list[0].wornCount):0}});
+ var first=inYear.filter(function(i){return i.purchaseDate}).sort(function(a,b){return String(a.purchaseDate).localeCompare(String(b.purchaseDate))||(Number(a.id)-Number(b.id))})[0]||null;
+ var dated=[];owned.forEach(function(i){var y=null,era=null;if(i.yearMade!==''&&i.yearMade!=null&&isFinite(Number(i.yearMade)))y=Number(i.yearMade);else{var r=eraRank(i.era);if(r<=2100){y=r;era=i.era}}if(y!=null)dated.push({i:i,y:y,era:era})});
+ dated.sort(function(a,b){return (a.y-b.y)||(Number(a.i.id)-Number(b.i.id))});
+ var covers=owned.filter(function(i){return i.cover&&i.cover.id&&gal.imgs[i.cover.id]});
+ covers.sort(function(){return Math.random()-0.5});
+ return {Y:Y,total:inYear.length,byType:byType,noDateOwned:owned.filter(function(i){return !i.purchaseDate}).length,gem:gTop?{names:gemNames,n:gTop}:null,worn:worn,first:first,oldest:dated[0]||null,oldestSkip:owned.length-dated.length,covers:covers.slice(0,12)};
+}
+function wrapThumb(i,big){return '<div style="position:relative;width:'+(big?'100%':'64px')+';max-width:'+(big?'260px':'64px')+';aspect-ratio:1;margin:0 auto;border-radius:10px;overflow:hidden;background:var(--card);flex:none">'+(i&&i.cover&&i.cover.id?coverImg(i.cover,big,!big):'')+'</div>'}
+function wrapBody(k,d){
+ var pl=function(n){return n===1?'':'s'};
+ if(k===0){
+  var rows=Object.keys(d.byType).filter(function(c){return d.byType[c]>0}).sort(function(a,b){return (d.byType[b]-d.byType[a])||a.localeCompare(b)});
+  return '<div style="text-align:center;margin:8px 0 14px"><div style="font-size:48px;line-height:1">'+d.total+'</div><div class="meta">piece'+pl(d.total)+' acquired in '+d.Y+'</div></div>'
+   +(rows.length?'<ul style="list-style:none;padding:0;margin:0">'+rows.map(function(c){return '<li style="display:flex;justify-content:space-between;padding:6px 0"><span>'+esc(c)+'</span><strong>'+d.byType[c]+'</strong></li>'}).join('')+'</ul>':'<p class="meta">Nothing logged for '+d.Y+' yet.</p>')
+   +'<p class="meta" style="margin-top:12px">Pieces you sold, gave away, melted or returned are not counted. '+d.noDateOwned+' owned piece'+pl(d.noDateOwned)+' with no date acquired '+(d.noDateOwned===1?'is':'are')+' left out.</p>';
+ }
+ if(k===1){
+  if(!d.gem)return '<p class="meta">No stones recorded on pieces acquired this year yet.</p>';
+  return '<div style="text-align:center;margin:12px 0"><div style="font-size:30px;line-height:1.2">'+d.gem.names.map(esc).join(' &amp; ')+'</div><p class="meta" style="margin-top:8px">'+(d.gem.names.length>1?'Tied: ':'')+'first stone on '+d.gem.n+' piece'+pl(d.gem.n)+' acquired in '+d.Y+'</p></div>'
+   +'<p class="meta">Counts pieces acquired this year, using each piece\u2019s first stone. Diamonds are left out.</p>';
+ }
+ if(k===2){
+  return '<p class="meta" style="margin:0 0 6px">Wears are all time.</p>'+d.worn.map(function(w){
+   return '<div style="display:flex;gap:12px;align-items:center;padding:8px 0">'+wrapThumb(w.i,false)+'<div style="min-width:0"><div class="meta">'+esc(w.c)+'</div>'+(w.i?'<div>'+esc(title(w.i))+'</div><div class="meta">'+w.n+' wear'+pl(w.n)+'</div>':'<div class="meta">No wears logged</div>')+'</div></div>';
+  }).join('');
+ }
+ if(k===3){
+  var f=d.first;
+  if(!f)return '<p class="meta">No pieces acquired in '+d.Y+' yet.</p>';
+  return '<div style="text-align:center">'+wrapThumb(f,true)+'<h4 style="margin:12px 0 4px">'+esc(title(f))+'</h4><p class="meta">'+esc(f.category||'')+' · acquired '+esc(fmtDate(f.purchaseDate))+'</p></div>';
+ }
+ if(k===4){
+  var o=d.oldest;
+  if(!o)return '<p class="meta">No pieces with a year made or an era yet.</p>';
+  return '<div style="text-align:center">'+wrapThumb(o.i,true)+'<h4 style="margin:12px 0 4px">'+esc(title(o.i))+'</h4><p class="meta">'+(o.era?'Era: '+esc(o.era)+', from '+o.y:'Made in '+o.y)+'</p></div>'
+   +'<p class="meta" style="margin-top:12px">'+d.oldestSkip+' owned piece'+pl(d.oldestSkip)+' with no year made or era '+(d.oldestSkip===1?'is':'are')+' left out.</p>';
+ }
+ if(d.covers.length<3)return '<p class="meta">Add cover photos to at least 3 pieces to see a collage.</p>';
+ return '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px">'+d.covers.map(function(i){return '<div style="position:relative;aspect-ratio:1;overflow:hidden;border-radius:8px;background:var(--card)">'+coverImg(i.cover,false,true)+'</div>'}).join('')+'</div>';
+}
+function wrapHTML(){
+ var d=wrapCards||(wrapCards=wrapCollect());
+ var titles=['Acquired','Favorite gem','Most worn','First of the year','Oldest piece','Collage'];
+ var last=titles.length-1;
+ return '<div class="modal" data-a="backdrop"><div style="max-width:520px;width:94vw;max-height:88vh;display:flex;flex-direction:column;text-align:left;overflow:hidden">'
+  +'<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3 class="mh" style="margin:0">Year in Review '+d.Y+'</h3><button data-a="x" aria-label="Close" style="width:40px;height:40px;padding:0;border:0;background:none">&times;</button></div>'
+  +'<p class="meta" style="margin:4px 0 10px">'+(wrapIdx+1)+' of '+titles.length+' · '+titles[wrapIdx]+'</p>'
+  +'<div style="overflow:auto;flex:1;min-height:0;padding:0 2px">'+wrapBody(wrapIdx,d)+'</div>'
+  +'<div class="bar" style="margin-top:12px"><button data-a="wrapnav" data-v="-1"'+(wrapIdx===0?' disabled':'')+'>Previous</button><button data-a="wrapnav" data-v="1"'+(wrapIdx===last?' disabled':'')+'>Next</button></div></div></div>';
+}
 function popup(i){
  if(!i)return;
  document.getElementById('modal').innerHTML='<div class="modal" data-a="backdrop"><div style="max-width:520px;width:94vw;max-height:88vh;display:flex;flex-direction:column;text-align:left;overflow:hidden"><div style="position:relative;flex:1;min-height:0;display:flex;flex-direction:column"><div id="pscroll" style="overflow:auto;flex:1;min-height:0;padding:4px 4px 0">'+pieceBodyHTML(i)+'</div><div id="pfT" style="position:absolute;top:0;left:0;right:0;height:28px;pointer-events:none;opacity:0;background:linear-gradient(to bottom,var(--card) 0%,color-mix(in srgb,var(--card) 45%,transparent) 55%,transparent 100%)"></div><div id="pfB" style="position:absolute;bottom:0;left:0;right:0;height:28px;pointer-events:none;opacity:0;background:linear-gradient(to top,var(--card) 0%,color-mix(in srgb,var(--card) 45%,transparent) 55%,transparent 100%)"></div></div><div class="bar" style="flex:none;position:relative;justify-content:center;gap:12px;margin:0;padding:12px 4px 4px;border-top:1px solid var(--line);background:var(--card)">'+popTrackHTML(i)+'<button class="pri" data-a="edit" data-id="'+i.id+'">Edit</button><button data-a="x">Close</button></div></div></div>';
@@ -2800,6 +2861,8 @@ document.addEventListener('click',function(e){
   case 'updclose':{var ub=document.getElementById('upd');if(ub){ub.hidden=true;ub.innerHTML=''}break}
   case 'drawer':drawer(true);break;
   case 'dclose':drawer(false);break;
+  case 'wrap':wrapIdx=0;wrapCards=null;document.getElementById('modal').innerHTML=wrapHTML();break;
+  case 'wrapnav':wrapIdx=Math.max(0,Math.min(5,wrapIdx+Number(d.v)));document.getElementById('modal').innerHTML=wrapHTML();break;
   case 'nav':if(d.new)editing=newItem();if(d.v==='secret'){secretGate();break}trailReset();collId=null;show(d.v);break;
   case 'jotd':show('jotd');break;
   case 'jlock':if(!jotdSel)jotdSel={ring1:null,ring2:null,earring:null,necklace:null};jotdLock[d.k]=!jotdLock[d.k];if(!jotdLock[d.k]&&!jotdSel[d.k]&&(d.k!=='ring2'||jotdSel.ring1))jotdRoll(d.k);renderMain();break;
@@ -3262,7 +3325,7 @@ function confettiBurst(){
  })();
 }
 /* ---------- update banner with What's new CTA (no popup) ---------- */
-var WHATS_NEW='Filters: The Motif and Stone filters have an N/A option for pieces with none.';
+var WHATS_NEW='Menu: New Year in Review, a year-end wrap you page through with Previous and Next: pieces acquired by type, favorite gem, most worn per category, first and oldest pieces, and a cover collage. Status: New Needs repair status, right after Keep, counted in the Keep tab.';
 function updateBannerCheck(){
  var seen=null;try{seen=localStorage.getItem('ntts_seen_ver')}catch(e){}
  try{localStorage.setItem('ntts_seen_ver',APP_VERSION)}catch(e){}
